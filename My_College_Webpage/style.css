@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef2f5;
+    color: #222831;
+    padding: 36px 20px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 880px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #cfd8dc;
+    border-top: 5px solid #2c5282;
+}
+
+/* Header */
+.site-header {
+    padding: 28px 32px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #d9e2ec;
+}
+
+.site-header h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.9rem;
+    color: #1a365d;
+    margin-bottom: 4px;
+}
+
+.site-header p {
+    font-size: 0.95rem;
+    color: #52606d;
+}
+
+/* Navigation Menu */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #2c5282;
+    border-bottom: 2px solid #1a365d;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 22px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-right: 1px solid #3c6aa0;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar a:hover {
+    background-color: #1a365d;
+    color: #dbeafe;
+}
+
+/* Welcome Section */
+.welcome-section {
+    padding: 30px 32px;
+    background-color: #f4f7f9;
+    border-bottom: 1px solid #d9e2ec;
+}
+
+.welcome-section h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.4rem;
+    color: #1a365d;
+    margin-bottom: 10px;
+}
+
+.welcome-section p {
+    color: #334e68;
+    font-size: 0.98rem;
+}
+
+/* Courses Section */
+.courses-section {
+    padding: 30px 32px;
+}
+
+.courses-section h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.35rem;
+    color: #1a365d;
+    margin-bottom: 18px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #2c5282;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.course-box {
+    background-color: #f9fbfc;
+    border: 1px solid #bcccdc;
+    border-top: 4px solid #2c5282;
+    padding: 20px 18px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.course-box:hover {
+    background-color: #e6eef5;
+    border-color: #2c5282;
+}
+
+.course-box h3 {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 1.08rem;
+    color: #1a365d;
+    margin-bottom: 8px;
+}
+
+.course-box p {
+    font-size: 0.92rem;
+    color: #486581;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #1a365d;
+    color: #e2e8f0;
+    text-align: center;
+    padding: 16px 20px;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 680px) {
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar a {
+        flex: 1 1 auto;
+        text-align: center;
+        border-right: none;
+        border-bottom: 1px solid #3c6aa0;
+    }
+}

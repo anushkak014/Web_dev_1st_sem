@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anushka Keshri - Introduction</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background-color: #fdf2f5;
+            color: #3b1c2a;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .page-frame {
+            max-width: 860px;
+            margin: 0 auto;
+            background-color: #fffafb;
+            border: 2px solid #d47a94;
+            box-shadow: 10px 10px 0px #f2c6d4;
+        }
+
+        /* Top Split Banner */
+        .hero-box {
+            display: flex;
+            flex-wrap: wrap;
+            border-bottom: 2px solid #d47a94;
+            background-color: #fae1e8;
+        }
+
+        .photo-panel {
+            flex: 0 0 240px;
+            border-right: 2px solid #d47a94;
+            background-color: #f4ccd8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+
+        .profile-img {
+            width: 200px;
+            height: 240px;
+            object-fit: cover;
+            object-position: top center;
+            border: 3px solid #ffffff;
+            outline: 1px solid #b55472;
+            display: block;
+        }
+
+        .intro-panel {
+            flex: 1;
+            min-width: 260px;
+            padding: 36px 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .label-tag {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #a64362;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        h1 {
+            font-size: 2.3rem;
+            color: #4a152b;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .role {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            font-size: 1rem;
+            color: #8f3a56;
+            font-weight: 600;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #d47a94;
+        }
+
+        .intro-text {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            font-size: 0.98rem;
+            line-height: 1.65;
+            color: #4d2838;
+        }
+
+        /* Content Grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            border-bottom: 2px solid #d47a94;
+        }
+
+        .section-box {
+            padding: 28px 30px;
+        }
+
+        .section-box:first-child {
+            border-right: 2px solid #d47a94;
+            background-color: #fff5f8;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            color: #7d2946;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 16px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #e5a3b6;
+        }
+
+        .edu-list {
+            list-style: square;
+            padding-left: 18px;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            color: #4d2838;
+        }
+
+        .edu-list li {
+            margin-bottom: 12px;
+            line-height: 1.5;
+            font-size: 0.95rem;
+        }
+
+        .interest-list {
+            list-style: none;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .interest-list li {
+            background-color: #fce8ee;
+            border: 1px solid #d47a94;
+            color: #5c1e35;
+            padding: 9px 12px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-align: center;
+        }
+
+        /* Bottom Links Bar */
+        .links-bar {
+            padding: 24px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            background-color: #f7dbe3;
+        }
+
+        .links-bar h2 {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+            font-size: 1.1rem;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn-group a {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            text-decoration: none;
+            padding: 10px 24px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            border: 2px solid #7d2946;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .btn-github {
+            background-color: #7d2946;
+            color: #ffffff;
+        }
+
+        .btn-github:hover {
+            background-color: #5c1c33;
+        }
+
+        .btn-linkedin {
+            background-color: #ffffff;
+            color: #7d2946;
+        }
+
+        .btn-linkedin:hover {
+            background-color: #7d2946;
+            color: #ffffff;
+        }
+
+        /* Responsive Adjustment for Small Screens */
+        @media (max-width: 680px) {
+            .photo-panel {
+                flex: 1 1 100%;
+                border-right: none;
+                border-bottom: 2px solid #d47a94;
+            }
+
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-box:first-child {
+                border-right: none;
+                border-bottom: 2px solid #d47a94;
+            }
+
+            .interest-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-frame">
+        <header class="hero-box">
+            <div class="photo-panel">
+                <img src="profile.jpeg" alt="Photo of Anushka Keshri" class="profile-img">
+            </div>
+            <div class="intro-panel">
+                <span class="label-tag">Student Profile</span>
+                <h1>Anushka Keshri</h1>
+                <p class="role">First Year B.Tech CSE Student &bull; Rungta University</p>
+                <p class="intro-text">
+                    I am a first year student currently pursuing B.Tech in Computer Science &amp; Engineering
+                    from Rungta University. I am curious about learning new things and enjoy exploring
+                    both technology and creative arts.
+                </p>
+            </div>
+        </header>
+
+        <main class="content-grid">
+            <section class="section-box">
+                <h2>Education</h2>
+                <ul class="edu-list">
+                    <li><strong>B.Tech in CSE (First Year)</strong><br>Rungta International Skills University</li>
+                    <li><strong>12th Grade</strong><br>Completed in 2025</li>
+                    <li><strong>10th Grade</strong><br>Completed in 2023</li>
+                </ul>
+            </section>
+
+            <section class="section-box">
+                <h2>Interests</h2>
+                <ul class="interest-list">
+                    <li>New Technologies</li>
+                    <li>Programming</li>
+                    <li>Learning New Things</li>
+                    <li>Cultural Art</li>
+                    <li>Dancing</li>
+                    <li>Music</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="links-bar">
+            <h2>Connect With Me</h2>
+            <div class="btn-group">
+                <a href="https://github.com/anushkak014" target="_blank" class="btn-github">GitHub</a>
+                <a href="https://www.linkedin.com/in/anushka-keshri-62b29a427" target="_blank" class="btn-linkedin">LinkedIn</a>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
